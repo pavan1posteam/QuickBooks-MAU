@@ -1,0 +1,1 @@
+{"StoreID":"10000","StockedItems":false,"FtpServer":"54.174.152.95","FtpUserName":"AAAStore_10000","FtpPassword":"dZkZ0z1Si/F4dILx0ZB0/w==","UpFolder":"//Upload","UpTime":0}

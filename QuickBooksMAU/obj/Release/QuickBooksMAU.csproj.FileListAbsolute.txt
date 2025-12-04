@@ -1,0 +1,14 @@
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.FormMain.resources
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.FormSettings.resources
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.Properties.Resources.resources
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.csproj.GenerateResource.Cache
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\bin\Release\QuickBooksMAU.exe.config
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\bin\Release\QuickBooksMAU.exe.manifest
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\bin\Release\QuickBooksMAU.application
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\bin\Release\QuickBooksMAU.exe
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\bin\Release\QuickBooksMAU.pdb
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.csprojResolveAssemblyReference.cache
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.exe.manifest
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.application
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.exe
+C:\Workspace\MobileUpdater\Projects\QuickBooks\QuickBooksMAU\QuickBooksMAU\obj\Release\QuickBooksMAU.pdb

@@ -42,6 +42,11 @@ namespace QuickBooksMAU
             {
                 btnUpload.Enabled = false;
             }
+            //if (!string.IsNullOrEmpty(Argsprams))
+            //{
+            //    await Task.Run(() => Uploading());
+            //    Environment.Exit(0);
+            //}
         }
 
         private void btnUpload_Click(object sender, EventArgs e)//Upload Button

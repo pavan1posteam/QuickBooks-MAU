@@ -62,7 +62,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>48/T/nITzSDkuhKG15mh+/HIl2yMA8Hl7bsbIz36ZQY=</dsig:DigestValue>
+        <dsig:DigestValue>ON+S3BQrmyCXgF3qx3FEC5bUsFmTabFA9a7+nqDpbrI=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -75,13 +75,13 @@
       <dsig:DigestValue>nEJJA0S1InQbVALF+m9uETLTZ0Y/qAAUCv4IXy0+dj0=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="QuickBooksMAU.exe.config" size="378">
+  <file name="QuickBooksMAU.exe.config" size="371">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>ArjPwcToMXYBMrE+PZyw8Nzw8OsR9ssyPaXHAVlQs5o=</dsig:DigestValue>
+      <dsig:DigestValue>2GeNUpMC9boHT/MrfsHLLnnNPvWXolgHrIHl+heTw0g=</dsig:DigestValue>
     </hash>
   </file>
 </asmv1:assembly>

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using Interop.qbposfc4;
+using Interop.qbposfc3;
 using QuickBooksMAU.Model;
 using System.Xml.Serialization;
 using System.Xml;
@@ -64,7 +64,8 @@ namespace QuickBooksMAU
                 IMsgSetResponse response = sessionManager.DoRequests(setrequest); //Getting response
                 var obj = response.ResponseList;
                 var s = response.ToXMLString(); // convert result to xml string
-                var path = @"C:\Bottlecapps\Inventory_Tax(" + DateTime.Now.ToString("MM-dd-yyyy") + ").txt";
+                //var path = @"C:\Bottlecapps\Inventory_Tax(" + DateTime.Now.ToString("MM-dd-yyyy") + ").txt";
+                var path = @"C:\Bottlecapps\Inventory_Tax.txt";
                 File.WriteAllText(path, s);                               // File.WriteAllText("tax.json", JsonConvert.SerializeObject(s));
                 var firstelement = obj.GetAt(0);
                 if (firstelement.StatusCode == 0)
@@ -124,7 +125,8 @@ namespace QuickBooksMAU
 
                 var obj = response.ResponseList;
                 var s = response.ToXMLString();
-                var path = @"C:\Bottlecapps\Inventory_Cat(" + DateTime.Now.ToString("MM-dd-yyyy") + ").txt";
+                //var path = @"C:\Bottlecapps\Inventory_Cat(" + DateTime.Now.ToString("MM-dd-yyyy") + ").txt";
+                var path = @"C:\Bottlecapps\Inventory_Cat.txt";
                 File.WriteAllText(path, s);
                 // convert result to xml string
                 //File.WriteAllText("cat.json", JsonConvert.SerializeObject(s));
@@ -173,7 +175,8 @@ namespace QuickBooksMAU
                 var obj = response.ResponseList;
                 var s = response.ToXMLString(); // convert result to xml string
                 //File.WriteAllText("item.json", JsonConvert.SerializeObject(s));
-                var path = @"C:\Bottlecapps\Inventory_Data(" + DateTime.Now.ToString("MM-dd-yyyy")+").txt";
+                //var path = @"C:\Bottlecapps\Inventory_Data(" + DateTime.Now.ToString("MM-dd-yyyy")+").txt";
+                var path = @"C:\Bottlecapps\Inventory_Data.txt";
                 File.WriteAllText(path, s);
                 //FormMain main1 = new FormMain();
                 //main1.Upload("Inventory_Data(" + DateTime.Now.ToString("MM-dd-yyyy") + ").txt", "Raw");

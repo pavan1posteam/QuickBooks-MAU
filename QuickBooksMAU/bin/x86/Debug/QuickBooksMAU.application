@@ -4,7 +4,7 @@
   <description asmv2:publisher="QuickBooksMAU" asmv2:product="QuickBooksMAU" xmlns="urn:schemas-microsoft-com:asm.v1" />
   <deployment install="true" mapFileExtensions="true" />
   <compatibleFrameworks xmlns="urn:schemas-microsoft-com:clickonce.v2">
-    <framework targetVersion="4.5" profile="Full" supportedRuntime="4.0.30319" />
+    <framework targetVersion="4.8" profile="Full" supportedRuntime="4.0.30319" />
   </compatibleFrameworks>
   <dependency>
     <dependentAssembly dependencyType="install" codebase="QuickBooksMAU.exe.manifest" size="4662">
@@ -14,7 +14,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>vrvao1qfqvmOJ0pYo6EMfU2u5jDq5rHvvvZfvr95qtg=</dsig:DigestValue>
+        <dsig:DigestValue>cszlYJ3CBH+5gVLn8HReTd+5ZbVWpvlGQIFV1Pw/d+g=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
